@@ -1,0 +1,4 @@
+﻿components/Dashboard.tsx(832,7): error TS1005: ')' expected.
+components/Dashboard.tsx(832,9): error TS1109: Expression expected.
+components/Dashboard.tsx(833,5): error TS1109: Expression expected.
+components/Dashboard.tsx(1418,3): error TS1128: Declaration or statement expected.
